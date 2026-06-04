@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing & Reports
+.pytest_cache/
+reports/
+test-reports/
+.html/
+.coverage
+htmlcov/
+
+# Local IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.workspace
